@@ -158,3 +158,8 @@ static void TrabalhandoComLinq()
     //trabalhandoComLinq.AulaCount();
     trabalhandoComLinq.AulaFisrtAndOrDefault();
 }
+
+static void TesteParaOCommit()
+{
+    
+}
