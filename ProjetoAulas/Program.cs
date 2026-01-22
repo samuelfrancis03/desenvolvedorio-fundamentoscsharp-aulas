@@ -159,7 +159,4 @@ static void TrabalhandoComLinq()
     trabalhandoComLinq.AulaFisrtAndOrDefault();
 }
 
-static void TesteParaOCommit()
-{
-    
-}
+ 
