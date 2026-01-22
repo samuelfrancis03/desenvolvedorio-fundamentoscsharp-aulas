@@ -159,4 +159,3 @@ static void TrabalhandoComLinq()
     trabalhandoComLinq.AulaFisrtAndOrDefault();
 }
 
- 
